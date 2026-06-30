@@ -1,0 +1,45 @@
+# Thư mục chứa dữ liệu vật lý của Database, GeoServer, MQTT Broker
+volumes/
+database/data/
+geoserver_data/
+mosquitto/data/
+mosquitto/log/
+.env
+
+# MacOS / OS OS
+.DS_Store
+
+# Frontend/Backend dependencies (nếu có sau này)
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+
+# Không cho upload thư mục Wildfire---Web---HoanVo
+Wildfire---Web---HoanVo/
+frontend-code-template/
+
+# Claude Code & CodeGraph (tool artifacts)
+.claude/
+**/.codegraph/
+
+# Documentation (internal only)
+docs/
+
+# Test / scratch data
+data/test.geojson
+
+# Graphify generated assets
+graphify-out/
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local Environment secrets
+.env*
+!.env.example
+

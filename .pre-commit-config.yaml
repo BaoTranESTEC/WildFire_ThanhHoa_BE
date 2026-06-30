@@ -1,0 +1,15 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.4.0
+    hooks:
+      - id: check-added-large-files
+        args: ['--maxkb=5000'] # Chặn các tệp lớn hơn 5MB
+      - id: detect-private-key  # Phát hiện và chặn private keys
+      - id: trailing-whitespace  # Loại bỏ khoảng trắng thừa ở cuối dòng
+      - id: end-of-file-fixer    # Đảm bảo tệp kết thúc bằng một dòng trống
+      - id: check-yaml           # Kiểm tra cú pháp các tệp YAML
+      - id: check-toml           # Kiểm tra cú pháp các tệp TOML
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.18.0
+    hooks:
+      - id: gitleaks-system     # Quét và ngăn chặn rò rỉ API keys, secrets
